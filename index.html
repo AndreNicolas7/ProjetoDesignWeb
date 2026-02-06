@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Orçamento Web</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Orçamento de Serviço Web</h1>
+    </header>
+
+    <main>
+        <section class="formulario">
+            <h2>Adicionar Item</h2>
+            <form id="form">
+                <div class="campo">
+                    <label for="descricao">Descrição:</label>
+                    <input type="text" id="descricao" placeholder="Ex: Página inicial">
+                </div>
+                <div class="campo">
+                    <label for="categoria">Categoria:</label>
+                    <input type="text" id="categoria" placeholder="Ex: Desenvolvimento">
+                </div>
+                <div class="campo">
+                    <label for="quantidade">Quantidade:</label>
+                    <input value="1" type="number" id="quantidade" min="1" placeholder="1">
+                </div>
+                <div class="campo">
+                    <label for="valor">Valor Unitário (R$):</label>
+                    <input type="number" id="valor" min="0.01" step="0.01" placeholder="100.00">
+                </div>
+                <button type="submit">Adicionar</button>
+            </form>
+        </section>
+
+        <section class="resumo">
+            <h2>Resumo</h2>
+            <div class="cards">
+                <div class="card">
+                    <span class="rotulo">Total de Itens</span>
+                    <span class="numero" id="qtdItens">0</span>
+                </div>
+                <div class="card">
+                    <span class="rotulo">Valor Total</span>
+                    <span class="numero" id="valorTotal">R$ 0,00</span>
+                </div>
+                <div class="card">
+                    <span class="rotulo">Item Mais Caro</span>
+                    <span class="numero" id="maisCaro">-</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="listagem">
+            <h2>Itens do Orçamento</h2>
+            <table id="tabela">
+                <thead>
+                    <tr>
+                        <th>Descrição</th>
+                        <th>Categoria</th>
+                        <th>Qtd</th>
+                        <th>Valor Unit.</th>
+                        <th>Subtotal</th>
+                        <th>Ação</th>
+                    </tr>
+                </thead>
+                <tbody id="corpo">
+                </tbody>
+            </table>
+            <p id="vazio">Nenhum item cadastrado.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Orçamento Web &copy; 2026</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
